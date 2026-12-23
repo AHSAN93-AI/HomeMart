@@ -11,3 +11,6 @@ uploads/
 *.hmbak
 *_private.pem
 .pytest_cache/
+
+.vercel
+.env*
