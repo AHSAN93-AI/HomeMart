@@ -1,0 +1,12 @@
+.venv/
+.env
+.pytest_cache/
+__pycache__/
+**/__pycache__/
+instance/
+uploads/
+tests/
+*.db
+*.sqlite
+*.hmbak
+*_private.pem

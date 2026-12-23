@@ -1,0 +1,101 @@
+sku,name,price,stock
+HM-001,Basmati Rice 5kg,1850.00,42
+HM-002,Cooking Oil 1L,590.00,65
+HM-003,Whole Wheat Flour 10kg,1450.00,35
+HM-004,Refined Sugar 2kg,320.00,80
+HM-005,Black Tea Loose 450g,860.00,50
+HM-006,Green Tea Bags 25ct,310.00,48
+HM-007,Red Lentils Masoor 1kg,340.00,55
+HM-008,Split Chickpeas Chana Dal 1kg,310.00,60
+HM-009,White Chickpeas Kabuli 1kg,420.00,40
+HM-010,Pink Himalayan Salt 800g,140.00,90
+HM-011,Dishwashing Liquid 750ml,350.00,60
+HM-012,Laundry Detergent 2kg,1120.00,45
+HM-013,Fabric Softener 1L,640.00,30
+HM-014,Floor Cleaner Pine 1L,410.00,52
+HM-015,Glass Cleaner Spray 500ml,380.00,38
+HM-016,Bathroom Disinfectant 500ml,490.00,34
+HM-017,Heavy Duty Trash Bags 30ct,390.00,75
+HM-018,Kitchen Paper Towels 2-Roll,320.00,85
+HM-019,Facial Tissue Box 150ct,240.00,95
+HM-020,Toilet Tissue 4-Pack,460.00,70
+HM-021,LED Bulb 12W Warm White,420.00,110
+HM-022,LED Bulb 18W Cool Daylight,580.00,85
+HM-023,Extension Power Strip 4-Socket,1650.00,25
+HM-024,AA Alkaline Batteries 4-Pack,450.00,64
+HM-025,AAA Alkaline Batteries 4-Pack,450.00,58
+HM-026,Microfiber Cleaning Cloth 3-Pack,480.00,44
+HM-027,Scrub Sponge 4-Pack,210.00,88
+HM-028,Steel Wool Scourer 3-Pack,160.00,76
+HM-029,Broom Soft Bristle,650.00,22
+HM-030,Spin Mop Refill Head,490.00,28
+HM-031,Stainless Steel Saucepan 2L,2450.00,16
+HM-032,Non-Stick Frying Pan 26cm,2890.00,14
+HM-033,Glass Food Storage Set 3pc,1750.00,20
+HM-034,Plastic Storage Bin 25L,1350.00,18
+HM-035,Insulated Water Bottle 1L,1490.00,27
+HM-036,Ceramic Coffee Mug 350ml,490.00,46
+HM-037,Cutting Board Bamboo Medium,890.00,24
+HM-038,Chef Knife 8-Inch Stainless,1450.00,15
+HM-039,Aluminum Foil Roll 30m,540.00,50
+HM-040,Cling Wrap Roll 30m,390.00,54
+HM-041,UHT Full Cream Milk 1L,295.00,120
+HM-042,Skim Milk Carton 1L,310.00,65
+HM-043,Salted Butter 200g,520.00,32
+HM-044,Cheddar Cheese Block 200g,680.00,26
+HM-045,Natural Honey Jar 500g,1250.00,29
+HM-046,Strawberry Jam 450g,560.00,36
+HM-047,Peanut Butter Creamy 340g,740.00,31
+HM-048,Corn Flakes Cereal 500g,890.00,33
+HM-049,Rolled Oats 500g,520.00,45
+HM-050,Instant Coffee Jar 100g,1190.00,39
+HM-051,Extra Virgin Olive Oil 500ml,2150.00,24
+HM-052,Apple Cider Vinegar 500ml,490.00,30
+HM-053,Tomato Ketchup 800g,460.00,62
+HM-054,Soy Sauce Dark 300ml,350.00,40
+HM-055,Chili Garlic Sauce 300g,280.00,55
+HM-056,Turmeric Powder 200g,290.00,68
+HM-057,Red Chili Powder 200g,340.00,64
+HM-058,Coriander Powder 200g,260.00,60
+HM-059,Cumin Seeds Whole 100g,390.00,44
+HM-060,Black Peppercorns 100g,480.00,38
+HM-061,Penne Pasta 500g,360.00,58
+HM-062,Spaghetti Noodles 500g,340.00,62
+HM-063,Basmati Brown Rice 2kg,890.00,28
+HM-064,Semolina Suji 1kg,260.00,42
+HM-065,Gram Flour Besan 1kg,330.00,48
+HM-066,Canned Sweet Corn 400g,390.00,37
+HM-067,Canned Red Kidney Beans 400g,350.00,41
+HM-068,Tuna Chunks in Oil 185g,640.00,35
+HM-069,Crushed Tomatoes Tin 400g,380.00,44
+HM-070,Coconut Milk Can 400ml,520.00,29
+HM-071,Bath Soap Aloe 3-Pack,420.00,72
+HM-072,Liquid Handwash 250ml,360.00,58
+HM-073,Anti-Dandruff Shampoo 400ml,980.00,36
+HM-074,Moisturizing Conditioner 400ml,960.00,28
+HM-075,Herbal Toothpaste 150g,290.00,84
+HM-076,Soft Bristle Toothbrush 2-Pack,320.00,66
+HM-077,Body Lotion Shea 400ml,890.00,30
+HM-078,Cotton Swabs 200ct,190.00,74
+HM-079,Antiseptic Liquid 500ml,720.00,40
+HM-080,Adhesive Bandages 25ct,220.00,65
+HM-081,Cotton Bath Towel Large,1350.00,22
+HM-082,Cotton Hand Towel 2-Pack,780.00,30
+HM-083,Fitted Bed Sheet Queen,2950.00,12
+HM-084,Pillow Cover Pair Cotton,890.00,25
+HM-085,Door Mat Coir 40x60cm,950.00,19
+HM-086,Laundry Basket Ventilated 40L,1450.00,16
+HM-087,Clothes Hangers 10-Pack,590.00,34
+HM-088,Clothes Pegs 24-Pack,210.00,50
+HM-089,Umbrella Compact Folding,1150.00,18
+HM-090,Flashlight Rechargeable LED,1390.00,20
+HM-091,Scented Candle Vanilla Glass,690.00,26
+HM-092,Air Freshener Spray Lavender,480.00,42
+HM-093,Mosquito Repellent Coil 10ct,180.00,80
+HM-094,Shoe Polish Black 50ml,290.00,38
+HM-095,Super Glue 3g Tube,140.00,90
+HM-096,Packing Tape Clear 48mm,240.00,56
+HM-097,A4 Printing Paper 500 Sheets,1490.00,30
+HM-098,Ballpoint Pens Blue 10-Pack,280.00,60
+HM-099,Spiral Notebook A5 200pg,320.00,45
+HM-100,Reusable Shopping Tote Bag,250.00,110
